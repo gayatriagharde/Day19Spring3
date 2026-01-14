@@ -1,0 +1,37 @@
+==> Stereotype annotations are special annotations in Spring used to auto-detect and register beans in the application
+    context. The base annotation is @Component, and other annotations are meta-annotations derived from it:
+
+1) @Component: Generic annotation for any Spring-managed component.
+2) @Service: Marks a class as a service provider holding business logic.
+3) @Repository: Marks a class as a data access component (CRUD operations),Marks a class as a data access object (DAO).
+4) @Controller: Marks a class as a web controller handling HTTP requests.
+
+
+1) @Qualifier: Specifies which bean to inject when multiple beans of the same type exist.
+2) @Primary: Marks a bean as the default when multiple candidates exist.
+3) @Bean: Defines a bean explicitly in a configuration class.
+4) @Scope: Defines bean scope (singleton, prototype, etc.).
+5) @Value: Injects values from property files.
+6) @Lazy: Defers bean initialization until first use.
+7) @Required: Marks a property as mandatory for dependency injection.
+8) @Lookup: Used for method injection to return prototype-scoped beans.
+
+2) Context Configuration Annotations
+@Profile: Activates a bean or component only under a specific profile.
+@Import: Imports additional configuration classes.
+@ImportResource: Loads XML configuration files.
+@PropertySource: Specifies property file locations.
+
+
+3. Spring Web Annotations
+@Controller : Marks a class as an MVC controller
+@RequestMapping : Maps HTTP requests to handler methods
+@RequestBody : Binds request body to a Java object
+@ResponseBody : Sends method return value as HTTP response
+@PathVariable : Extracts values from the URI
+@RequestParam : Extracts query parameters from URL
+@RestController : Combines @Controller and @ResponseBody for REST APIs
+@ExceptionHandler : Handles exceptions in controller methods
+@ResponseStatus : Defines HTTP status for responses
+@ModelAttribute : Binds method parameters or return values to the model
+@CrossOrigin : Enables CORS for controllers or specific endpoints
